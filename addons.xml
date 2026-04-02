@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.cinepremium" name="Matelotri Cinema Repository" version="1.0.0" provider-name="Agustin">
+	<extension point="xbmc.addon.repository" name="Matelotri Cinema Repository">
+		<dir>
+			<info compressed="false">https://actualizarcabel2-prog.github.io/matelotri-cinema/addons.xml</info>
+			<checksum>https://actualizarcabel2-prog.github.io/matelotri-cinema/addons.xml.md5</checksum>
+			<datadir zip="true">https://actualizarcabel2-prog.github.io/matelotri-cinema/</datadir>
+		</dir>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="es_ES">Repositorio Matelotri Cinema</summary>
+		<platform>all</platform>
+	</extension>
+</addon>
+<addon id="plugin.program.matelotriwizard" name="Matelotri Wizard" version="1.0.4" provider-name="Agustin">
+	<requires><import addon="xbmc.python" version="3.0.0"/></requires>
+	<extension point="xbmc.python.pluginsource" library="default.py"><provides>executable</provides></extension>
+	<extension point="xbmc.service" library="service.py" start="startup"/>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="es_ES">Matelotri Wizard</summary>
+		<platform>all</platform>
+	</extension>
+</addon>
+<addon id="plugin.video.cinepremium" name="Cine Premium" version="1.2.0" provider-name="Agustin">
+	<requires><import addon="xbmc.python" version="3.0.0"/></requires>
+	<extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="es_ES">Cine Premium v1.2.0 con AK-KIT+Kalman</summary>
+		<platform>all</platform>
+		<assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets>
+	</extension>
+</addon>
+</addons>
